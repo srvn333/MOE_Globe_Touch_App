@@ -1,0 +1,1898 @@
+fileFormatVersion: 2
+guid: cc2a6d498d2ba6e4d8b9512aa34ee599
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5235052852840863496
+    second: MOE Logo_0
+  - first:
+      213: -4772513792967582184
+    second: MOE Logo_1
+  - first:
+      213: -6463218273839825334
+    second: MOE Logo_2
+  - first:
+      213: 7815030889618309163
+    second: MOE Logo_3
+  - first:
+      213: 316293956790276338
+    second: MOE Logo_4
+  - first:
+      213: 5996109934782065817
+    second: MOE Logo_5
+  - first:
+      213: 7992657056982016499
+    second: MOE Logo_6
+  - first:
+      213: -4229037948878664264
+    second: MOE Logo_7
+  - first:
+      213: 4624277451044000063
+    second: MOE Logo_8
+  - first:
+      213: -5218936207181333181
+    second: MOE Logo_9
+  - first:
+      213: -742159042287573157
+    second: MOE Logo_10
+  - first:
+      213: -2335450881879480632
+    second: MOE Logo_11
+  - first:
+      213: -6888546970297207943
+    second: MOE Logo_12
+  - first:
+      213: -7928594527942846089
+    second: MOE Logo_13
+  - first:
+      213: -1610685759104877319
+    second: MOE Logo_14
+  - first:
+      213: -6675047341751299412
+    second: MOE Logo_15
+  - first:
+      213: -4127702832714890841
+    second: MOE Logo_16
+  - first:
+      213: 5669247386972410275
+    second: MOE Logo_17
+  - first:
+      213: 4893138410272942583
+    second: MOE Logo_18
+  - first:
+      213: 7228764129651133887
+    second: MOE Logo_19
+  - first:
+      213: 8693753256758999057
+    second: MOE Logo_20
+  - first:
+      213: 2002399624034479874
+    second: MOE Logo_21
+  - first:
+      213: 7385132444027309680
+    second: MOE Logo_22
+  - first:
+      213: 7135325223459090532
+    second: MOE Logo_23
+  - first:
+      213: -219793541754106349
+    second: MOE Logo_24
+  - first:
+      213: -6123006883278709120
+    second: MOE Logo_25
+  - first:
+      213: -6139264525084985615
+    second: MOE Logo_26
+  - first:
+      213: -8982468232719101755
+    second: MOE Logo_27
+  - first:
+      213: -9036802815722918514
+    second: MOE Logo_28
+  - first:
+      213: 6359290878984437351
+    second: MOE Logo_29
+  - first:
+      213: -6821763992785709886
+    second: MOE Logo_30
+  - first:
+      213: 7819615955175113490
+    second: MOE Logo_31
+  - first:
+      213: 815089592779040671
+    second: MOE Logo_32
+  - first:
+      213: -6201380323319166047
+    second: MOE Logo_33
+  - first:
+      213: 3684384804769520856
+    second: MOE Logo_34
+  - first:
+      213: -3779200625318019995
+    second: MOE Logo_35
+  - first:
+      213: 1989201442538522703
+    second: MOE Logo_36
+  - first:
+      213: 2098468742003723860
+    second: MOE Logo_37
+  - first:
+      213: -8362903643322246815
+    second: MOE Logo_38
+  - first:
+      213: -2678960227269870154
+    second: MOE Logo_39
+  - first:
+      213: -7112514820273970589
+    second: MOE Logo_40
+  - first:
+      213: 8524967871338656990
+    second: MOE Logo_41
+  - first:
+      213: 3394297321196860088
+    second: MOE Logo_42
+  - first:
+      213: 8521975544511237630
+    second: MOE Logo_43
+  - first:
+      213: -5063657087425974694
+    second: MOE Logo_44
+  - first:
+      213: 1907524247514373193
+    second: MOE Logo_45
+  - first:
+      213: -8101741681464153788
+    second: MOE Logo_46
+  - first:
+      213: 764997062248046020
+    second: MOE Logo_47
+  - first:
+      213: 1483779940195574525
+    second: MOE Logo_48
+  - first:
+      213: -8190958883417051148
+    second: MOE Logo_49
+  - first:
+      213: -3745308121415359765
+    second: MOE Logo_50
+  - first:
+      213: 3137463136774157226
+    second: MOE Logo_51
+  - first:
+      213: -5346170347169716821
+    second: MOE Logo_52
+  - first:
+      213: 4325758305049048719
+    second: MOE Logo_53
+  - first:
+      213: 5109380265719624187
+    second: MOE Logo_54
+  - first:
+      213: -8826767268233960831
+    second: MOE Logo_55
+  - first:
+      213: -693571045411266215
+    second: MOE Logo_56
+  - first:
+      213: 8890336781360443534
+    second: MOE Logo_57
+  - first:
+      213: -2457176751549799954
+    second: MOE Logo_58
+  - first:
+      213: 1335015898141435410
+    second: MOE Logo_59
+  - first:
+      213: -797994798275153238
+    second: MOE Logo_60
+  - first:
+      213: 484351304870967722
+    second: MOE Logo_61
+  - first:
+      213: 3260768801158100469
+    second: MOE Logo_62
+  - first:
+      213: -5085157422157968741
+    second: MOE Logo_63
+  - first:
+      213: -3190143041245248064
+    second: MOE Logo_64
+  - first:
+      213: -7498391396362541412
+    second: MOE Logo_65
+  - first:
+      213: 7626286402084720245
+    second: MOE Logo_66
+  - first:
+      213: -7394561811361692371
+    second: MOE Logo_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MOE Logo_0
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1150
+        width: 113
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f86606ba2b5957b0800000000000000
+      internalID: -5235052852840863496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_1
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 1134
+        width: 104
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ed38cbdff94cdb0800000000000000
+      internalID: -4772513792967582184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_2
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1111
+        width: 104
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4eb6f939390e46a0800000000000000
+      internalID: -6463218273839825334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_3
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1082
+        width: 89
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2087643031947c60800000000000000
+      internalID: 7815030889618309163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_4
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 1086
+        width: 88
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0561b8da3b36400800000000000000
+      internalID: 316293956790276338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_5
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 1114
+        width: 103
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c20e88736763350800000000000000
+      internalID: 5996109934782065817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_6
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 1139
+        width: 103
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1aee41f3f9bee60800000000000000
+      internalID: 7992657056982016499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_7
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 1150
+        width: 114
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bdc07354607f45c0800000000000000
+      internalID: -4229037948878664264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_8
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 990
+        width: 99
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31935c57dbbc2040800000000000000
+      internalID: 4624277451044000063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_9
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 990
+        width: 90
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d3881bb2d9297b0800000000000000
+      internalID: -5218936207181333181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_10
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 970
+        width: 84
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57ea9d784253b5f0800000000000000
+      internalID: -742159042287573157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_11
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1042
+        width: 69
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c66333fbcfc69fd0800000000000000
+      internalID: -2335450881879480632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_12
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1046
+        width: 69
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97377d01707f660a0800000000000000
+      internalID: -6888546970297207943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_13
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 974
+        width: 84
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7795cd9c849f7f190800000000000000
+      internalID: -7928594527942846089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_14
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 994
+        width: 91
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fcf5cbf5d1b5a9e0800000000000000
+      internalID: -1610685759104877319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_15
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 993
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca29ffffec77d53a0800000000000000
+      internalID: -6675047341751299412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_16
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 934
+        width: 71
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1c7a5a42477b6c0800000000000000
+      internalID: -4127702832714890841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_17
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 977
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a15d4426763dae40800000000000000
+      internalID: 5669247386972410275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_18
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 980
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9632d857be7e340800000000000000
+      internalID: 4893138410272942583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_19
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 938
+        width: 70
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd01f02daab15460800000000000000
+      internalID: 7228764129651133887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_20
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 843
+        width: 90
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118f30a868a66a870800000000000000
+      internalID: 8693753256758999057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_21
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 845
+        width: 86
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f63f059d3f9cb10800000000000000
+      internalID: 2002399624034479874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_22
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 876
+        width: 64
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ec57964d24d7660800000000000000
+      internalID: 7385132444027309680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_23
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 897
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460f9257c74c50360800000000000000
+      internalID: 7135325223459090532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_24
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 880
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e42d330f223fcf0800000000000000
+      internalID: -219793541754106349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_25
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 848
+        width: 86
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e96e44ea5b60ba0800000000000000
+      internalID: -6123006883278709120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_26
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 846
+        width: 90
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6f6201173fccaa0800000000000000
+      internalID: -6139264525084985615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_27
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 821
+        width: 71
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c01c86cbbcd75380800000000000000
+      internalID: -8982468232719101755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_28
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 775
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8de597d7b3d69280800000000000000
+      internalID: -9036802815722918514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_29
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 805
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ebf398c5db04850800000000000000
+      internalID: 6359290878984437351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_30
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 808
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c41574bac93451a0800000000000000
+      internalID: -6821763992785709886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_31
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 779
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2138038f74bd48c60800000000000000
+      internalID: 7819615955175113490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_32
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 824
+        width: 71
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9766b58aa7cf4b00800000000000000
+      internalID: 815089592779040671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_33
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 713
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1abc677c37540f9a0800000000000000
+      internalID: -6201380323319166047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_34
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 271
+        width: 959
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc52209570912330800000000000000
+      internalID: 3684384804769520856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_35
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 324
+        width: 29
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c3cf8ed059d8bc0800000000000000
+      internalID: -3779200625318019995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_36
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 461
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4804393c201b9b10800000000000000
+      internalID: 1989201442538522703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_37
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 461
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e8463e3324f1d10800000000000000
+      internalID: 2098468742003723860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_38
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 324
+        width: 28
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16915f8e17ff0fb80800000000000000
+      internalID: -8362903643322246815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_39
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 461
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdfd26fddb62dad0800000000000000
+      internalID: -2678960227269870154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_40
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 324
+        width: 150
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3626ed564754b4d90800000000000000
+      internalID: -7112514820273970589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_41
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 266
+        width: 58
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed432cc9c15ce4670800000000000000
+      internalID: 8524967871338656990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_42
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 266
+        width: 58
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2bffb0e67fa1f20800000000000000
+      internalID: 3394297321196860088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_43
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 266
+        width: 149
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd882b3b93244670800000000000000
+      internalID: 8521975544511237630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_44
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 267
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ee59715b64ab9b0800000000000000
+      internalID: -5063657087425974694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_45
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 267
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94cd9855233e87a10800000000000000
+      internalID: 1907524247514373193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_46
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 48
+        width: 126
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4496a569dd4d09f80800000000000000
+      internalID: -8101741681464153788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_47
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 141
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd138566c0dd9a00800000000000000
+      internalID: 764997062248046020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_48
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 141
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df225348ef1779410800000000000000
+      internalID: 1483779940195574525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_49
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 48
+        width: 46
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ffa8180b4ed35e80800000000000000
+      internalID: -8190958883417051148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_50
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 48
+        width: 48
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2e6a86b1ef50cc0800000000000000
+      internalID: -3745308121415359765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_51
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 48
+        width: 78
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa37e4399128a8b20800000000000000
+      internalID: 3137463136774157226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_52
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 48
+        width: 86
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5e83cf4669ec5b0800000000000000
+      internalID: -5346170347169716821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_53
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 48
+        width: 45
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86f4a4724e280c30800000000000000
+      internalID: 4325758305049048719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_54
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1fb90f74a28e640800000000000000
+      internalID: 5109380265719624187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_55
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 48
+        width: 18
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182aedd8fe5018580800000000000000
+      internalID: -8826767268233960831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_56
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 48
+        width: 84
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951e3c31fc0ff56f0800000000000000
+      internalID: -693571045411266215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_57
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 48
+        width: 18
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80349a1332d06b70800000000000000
+      internalID: 8890336781360443534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_58
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 48
+        width: 68
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1a68d53ca56edd0800000000000000
+      internalID: -2457176751549799954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_59
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 48
+        width: 49
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216283ad2ede68210800000000000000
+      internalID: 1335015898141435410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_60
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 73
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2333c75f3fce4f0800000000000000
+      internalID: -797994798275153238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_61
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 48
+        width: 84
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9b45112f2c8b600800000000000000
+      internalID: 484351304870967722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_62
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 48
+        width: 83
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f574b7c2f3904d20800000000000000
+      internalID: 3260768801158100469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_63
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 48
+        width: 77
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a45515444ed69b0800000000000000
+      internalID: -5085157422157968741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_64
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 48
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c584eb5ec55ab3d0800000000000000
+      internalID: -3190143041245248064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_65
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 48
+        width: 18
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9627f0d0cc50f790800000000000000
+      internalID: -7498391396362541412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_66
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 48
+        width: 85
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ec6afa31306d960800000000000000
+      internalID: 7626286402084720245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MOE Logo_67
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 48
+        width: 84
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d250e1ce53d316990800000000000000
+      internalID: -7394561811361692371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MOE Logo_0: -5235052852840863496
+      MOE Logo_1: -4772513792967582184
+      MOE Logo_10: -742159042287573157
+      MOE Logo_11: -2335450881879480632
+      MOE Logo_12: -6888546970297207943
+      MOE Logo_13: -7928594527942846089
+      MOE Logo_14: -1610685759104877319
+      MOE Logo_15: -6675047341751299412
+      MOE Logo_16: -4127702832714890841
+      MOE Logo_17: 5669247386972410275
+      MOE Logo_18: 4893138410272942583
+      MOE Logo_19: 7228764129651133887
+      MOE Logo_2: -6463218273839825334
+      MOE Logo_20: 8693753256758999057
+      MOE Logo_21: 2002399624034479874
+      MOE Logo_22: 7385132444027309680
+      MOE Logo_23: 7135325223459090532
+      MOE Logo_24: -219793541754106349
+      MOE Logo_25: -6123006883278709120
+      MOE Logo_26: -6139264525084985615
+      MOE Logo_27: -8982468232719101755
+      MOE Logo_28: -9036802815722918514
+      MOE Logo_29: 6359290878984437351
+      MOE Logo_3: 7815030889618309163
+      MOE Logo_30: -6821763992785709886
+      MOE Logo_31: 7819615955175113490
+      MOE Logo_32: 815089592779040671
+      MOE Logo_33: -6201380323319166047
+      MOE Logo_34: 3684384804769520856
+      MOE Logo_35: -3779200625318019995
+      MOE Logo_36: 1989201442538522703
+      MOE Logo_37: 2098468742003723860
+      MOE Logo_38: -8362903643322246815
+      MOE Logo_39: -2678960227269870154
+      MOE Logo_4: 316293956790276338
+      MOE Logo_40: -7112514820273970589
+      MOE Logo_41: 8524967871338656990
+      MOE Logo_42: 3394297321196860088
+      MOE Logo_43: 8521975544511237630
+      MOE Logo_44: -5063657087425974694
+      MOE Logo_45: 1907524247514373193
+      MOE Logo_46: -8101741681464153788
+      MOE Logo_47: 764997062248046020
+      MOE Logo_48: 1483779940195574525
+      MOE Logo_49: -8190958883417051148
+      MOE Logo_5: 5996109934782065817
+      MOE Logo_50: -3745308121415359765
+      MOE Logo_51: 3137463136774157226
+      MOE Logo_52: -5346170347169716821
+      MOE Logo_53: 4325758305049048719
+      MOE Logo_54: 5109380265719624187
+      MOE Logo_55: -8826767268233960831
+      MOE Logo_56: -693571045411266215
+      MOE Logo_57: 8890336781360443534
+      MOE Logo_58: -2457176751549799954
+      MOE Logo_59: 1335015898141435410
+      MOE Logo_6: 7992657056982016499
+      MOE Logo_60: -797994798275153238
+      MOE Logo_61: 484351304870967722
+      MOE Logo_62: 3260768801158100469
+      MOE Logo_63: -5085157422157968741
+      MOE Logo_64: -3190143041245248064
+      MOE Logo_65: -7498391396362541412
+      MOE Logo_66: 7626286402084720245
+      MOE Logo_67: -7394561811361692371
+      MOE Logo_7: -4229037948878664264
+      MOE Logo_8: 4624277451044000063
+      MOE Logo_9: -5218936207181333181
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
